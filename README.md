@@ -1,3 +1,8 @@
+> **Archived.** This skill lives on as the official
+> [OpenVoiceOS/ovos-skill-count](https://github.com/OpenVoiceOS/ovos-skill-count)
+> (`pip install ovos-skill-count`), which grew out of this one. Use that instead.
+> It counts up (to a number, or until stopped); counting down isn't carried over.
+
 # <img src='https://raw.githack.com/FortAwesome/Font-Awesome/master/svgs/solid//rocket.svg' card_color='#DB4040' width='50' height='50' style='vertical-align:bottom'/> Count
 
 Count and countdown skill
